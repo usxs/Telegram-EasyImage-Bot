@@ -1,5 +1,9 @@
 # Telegram EasyImage Bot
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 一个 Telegram 机器人，用于将图片上传到 EasyImages2.0 图床。
 
 ## 功能
